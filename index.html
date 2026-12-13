@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout">
+    <header class="sidebar">
+      <h1>Your Name</h1>
+      <p class="role">Full Stack (MERN) Intern</p>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about">
+        <h2>About</h2>
+        <p>I'm a student learning to build complete web apps with MongoDB, Express, React and Node. I enjoy turning ideas into clean, responsive interfaces and I'm currently working through my first internship projects.</p>
+        <ul class="tags">
+          <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>React</li><li>Git</li>
+        </ul>
+      </section>
+
+      <section id="education">
+        <h2>Education</h2>
+        <article class="entry">
+          <h3>B.Tech / B.E. in Your Branch</h3>
+          <p>Your College Name, Pune</p>
+          <p class="meta">2022 – 2026</p>
+        </article>
+        <article class="entry">
+          <h3>Higher Secondary (12th)</h3>
+          <p>Your Junior College</p>
+          <p class="meta">2020 – 2022</p>
+        </article>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Personal Portfolio</h3>
+            <p>Responsive site built with semantic HTML, Flexbox and Grid.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li></ul>
+          </article>
+          <article class="card">
+            <h3>React Component Library</h3>
+            <p>Reusable Header, Footer, Card, Button and Form components.</p>
+            <ul class="tags"><li>React</li><li>Props</li><li>State</li></ul>
+          </article>
+          <article class="card">
+            <h3>React Blog UI</h3>
+            <p>Post cards loaded from JSON with search and category filter.</p>
+            <ul class="tags"><li>React</li><li>JSON</li></ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <form id="contact-form">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+          <button type="submit">Send message</button>
+          <p id="form-status" role="status"></p>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Your Name</p>
+  </footer>
+
+  <script>
+    document.getElementById('contact-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      document.getElementById('form-status').textContent = 'Thanks, your message was sent.';
+      this.reset();
+    });
+  </script>
+</body>
+</html>
